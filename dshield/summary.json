@@ -1,24 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-03T07:50:16Z",
+  "generated_at": "2026-12-04T15:03:52Z",
   "source": {
     "name": "SANS Internet Storm Center (DShield)",
     "url": "https://isc.sans.edu",
     "license": "CC BY-NC-SA 4.0"
   },
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ssh": {
-    "reports": 186580,
-    "sources": 3872,
-    "targets": 253,
-    "rank": 2
+    "reports": 276687,
+    "sources": 6142,
+    "targets": 284,
+    "rank": 1
   },
   "ssh_history": [
-    {
-      "date": "2026-11-04",
-      "reports": 881594,
-      "sources": 18213
-    },
     {
       "date": "2026-11-05",
       "reports": 962097,
@@ -161,58 +156,63 @@
     },
     {
       "date": "2026-12-03",
-      "reports": 186580,
-      "sources": 3872
+      "reports": 675686,
+      "sources": 10847
+    },
+    {
+      "date": "2026-12-04",
+      "reports": 276687,
+      "sources": 6142
     }
   ],
   "top_ports": [
     {
-      "port": 80,
-      "service": "HTTP",
-      "reports": 196792,
-      "sources": 2873
-    },
-    {
       "port": 22,
       "service": "SSH",
-      "reports": 186580,
-      "sources": 3872
+      "reports": 276687,
+      "sources": 6142
     },
     {
       "port": 443,
       "service": "HTTPS",
-      "reports": 150985,
-      "sources": 6626
-    },
-    {
-      "port": 8000,
-      "service": "HTTP (alt)",
-      "reports": 103656,
-      "sources": 1435
-    },
-    {
-      "port": 2222,
-      "service": "SSH (alt)",
-      "reports": 97437,
-      "sources": 1701
+      "reports": 178092,
+      "sources": 9128
     },
     {
       "port": 8080,
       "service": "HTTP (alt)",
-      "reports": 90205,
-      "sources": 2107
+      "reports": 159810,
+      "sources": 3607
+    },
+    {
+      "port": 8000,
+      "service": "HTTP (alt)",
+      "reports": 138226,
+      "sources": 2510
+    },
+    {
+      "port": 23,
+      "service": "Telnet",
+      "reports": 128387,
+      "sources": 7042
+    },
+    {
+      "port": 80,
+      "service": "HTTP",
+      "reports": 124845,
+      "sources": 5759
     },
     {
       "port": 9000,
       "service": null,
-      "reports": 86571,
-      "sources": 897
+      "reports": 118809,
+      "sources": 1725
     },
     {
-      "port": 7547,
-      "service": null,
-      "reports": 69960,
-      "sources": 781
+      "port": 2222,
+      "service": "SSH (alt)",
+      "reports": 97938,
+      "sources": 3787
     }
   ],
   "top_usernames": [
