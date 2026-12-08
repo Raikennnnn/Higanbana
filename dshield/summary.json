@@ -1,24 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-07T19:55:30Z",
+  "generated_at": "2026-12-08T18:48:07Z",
   "source": {
     "name": "SANS Internet Storm Center (DShield)",
     "url": "https://isc.sans.edu",
     "license": "CC BY-NC-SA 4.0"
   },
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "ssh": {
-    "reports": 137684,
-    "sources": 5842,
-    "targets": 291,
-    "rank": 1
+    "reports": 13061,
+    "sources": 1345,
+    "targets": 87,
+    "rank": 2
   },
   "ssh_history": [
-    {
-      "date": "2026-11-08",
-      "reports": 1538911,
-      "sources": 19901
-    },
     {
       "date": "2026-11-09",
       "reports": 625170,
@@ -163,56 +158,61 @@
       "date": "2026-12-07",
       "reports": 137684,
       "sources": 5842
+    },
+    {
+      "date": "2026-12-08",
+      "reports": 13061,
+      "sources": 1345
     }
   ],
   "top_ports": [
     {
+      "port": 443,
+      "service": "HTTPS",
+      "reports": 29851,
+      "sources": 1695
+    },
+    {
       "port": 22,
       "service": "SSH",
-      "reports": 137684,
-      "sources": 5842
+      "reports": 13061,
+      "sources": 1345
+    },
+    {
+      "port": 53,
+      "service": "DNS",
+      "reports": 7070,
+      "sources": 407
     },
     {
       "port": 23,
       "service": "Telnet",
-      "reports": 108350,
-      "sources": 4625
+      "reports": 6953,
+      "sources": 1681
     },
     {
-      "port": 443,
-      "service": "HTTPS",
-      "reports": 72576,
-      "sources": 5482
+      "port": 9200,
+      "service": "Elasticsearch",
+      "reports": 6761,
+      "sources": 371
     },
     {
-      "port": 8080,
-      "service": "HTTP (alt)",
-      "reports": 38688,
-      "sources": 2248
-    },
-    {
-      "port": 2222,
-      "service": "SSH (alt)",
-      "reports": 35433,
-      "sources": 2184
+      "port": 465,
+      "service": null,
+      "reports": 4137,
+      "sources": 706
     },
     {
       "port": 80,
       "service": "HTTP",
-      "reports": 34202,
-      "sources": 2618
+      "reports": 3826,
+      "sources": 758
     },
     {
-      "port": 8000,
-      "service": "HTTP (alt)",
-      "reports": 30656,
-      "sources": 1372
-    },
-    {
-      "port": 9000,
-      "service": null,
-      "reports": 28756,
-      "sources": 1080
+      "port": 445,
+      "service": "SMB",
+      "reports": 3672,
+      "sources": 1048
     }
   ],
   "top_usernames": [
