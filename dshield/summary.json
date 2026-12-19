@@ -1,24 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-18T13:01:05Z",
+  "generated_at": "2026-12-19T12:31:55Z",
   "source": {
     "name": "SANS Internet Storm Center (DShield)",
     "url": "https://isc.sans.edu",
     "license": "CC BY-NC-SA 4.0"
   },
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "ssh": {
-    "reports": 38218,
-    "sources": 1853,
-    "targets": 232,
-    "rank": 1
+    "reports": 132864,
+    "sources": 5239,
+    "targets": 274,
+    "rank": 2
   },
   "ssh_history": [
-    {
-      "date": "2026-11-19",
-      "reports": 1673867,
-      "sources": 16759
-    },
     {
       "date": "2026-11-20",
       "reports": 1526097,
@@ -161,58 +156,63 @@
     },
     {
       "date": "2026-12-18",
-      "reports": 38218,
-      "sources": 1853
+      "reports": 709472,
+      "sources": 15060
+    },
+    {
+      "date": "2026-12-19",
+      "reports": 132864,
+      "sources": 5239
     }
   ],
   "top_ports": [
     {
-      "port": 22,
-      "service": "SSH",
-      "reports": 38218,
-      "sources": 1853
-    },
-    {
       "port": 443,
       "service": "HTTPS",
-      "reports": 29380,
-      "sources": 4877
+      "reports": 135601,
+      "sources": 8163
+    },
+    {
+      "port": 22,
+      "service": "SSH",
+      "reports": 132864,
+      "sources": 5239
     },
     {
       "port": 23,
       "service": "Telnet",
-      "reports": 26052,
-      "sources": 1260
+      "reports": 109073,
+      "sources": 4840
     },
     {
       "port": 2222,
       "service": "SSH (alt)",
-      "reports": 18623,
-      "sources": 1200
-    },
-    {
-      "port": 8080,
-      "service": "HTTP (alt)",
-      "reports": 17612,
-      "sources": 1218
+      "reports": 84870,
+      "sources": 2848
     },
     {
       "port": 80,
       "service": "HTTP",
-      "reports": 17286,
-      "sources": 1478
-    },
-    {
-      "port": 8000,
-      "service": "HTTP (alt)",
-      "reports": 13682,
-      "sources": 694
+      "reports": 66527,
+      "sources": 4689
     },
     {
       "port": 16767,
       "service": null,
-      "reports": 13652,
-      "sources": 1345
+      "reports": 63654,
+      "sources": 2494
+    },
+    {
+      "port": 51413,
+      "service": null,
+      "reports": 40433,
+      "sources": 1904
+    },
+    {
+      "port": 2323,
+      "service": null,
+      "reports": 33418,
+      "sources": 698
     }
   ],
   "top_usernames": [
